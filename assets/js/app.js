@@ -152,7 +152,7 @@
       '<h1>Claude <span class="swash">Thực Chiến</span></h1>' +
       '<p class="lead">' + esc(B.tagline) + ". Từ những gì bạn đã quen trong Claude Chat, đi tiếp sang Claude Code: giao việc cho một AI agent làm ngay trên máy tính, biến quy trình thành skill, tự chạy theo lịch, và đưa sản phẩm lên mạng.</p>" +
       '<div class="actions"><a class="btn" href="#/' + first + '">Bắt đầu học →</a><a class="btn ghost" href="#/K1">Tải thư mục thực hành</a><button class="btn ghost" id="heroPresent">' + ICO.present.replace("<svg", '<svg width="18" height="18"') + " Trình chiếu</button></div>" +
-      '<div class="hero-meta">' + logo(true) + "<span>Giảng viên: <strong>" + esc(B.trainer) + "</strong></span><span>Cập nhật theo công bố của Anthropic tới " + esc(B.updated) + "</span></div></div>" +
+      '<div class="hero-meta">' + logo(true) + "<span>Giảng viên: <strong>" + esc(B.trainer) + "</strong></span><span>Theo những cập nhật được công bố chính thức bởi Anthropic " + "</span></div></div>" +
       '<div class="hero-art">' + MASCOT + "</div></section>";
 
     h += '<div class="viec-grid">' + C.viec.map(function (v, i) {
