@@ -46,7 +46,7 @@
           { tag: "Hình thức", title: "Học trực tiếp, 4 giờ", text: "Trainer chia sẻ lý thuyết và làm mẫu, học viên thực hành ngay trên máy của mình với thư mục thực hành được chuẩn bị sẵn." },
           { tag: "Công cụ", title: "Ứng dụng Claude", text: "Thẻ Chat và thẻ Code trong ứng dụng Claude trên máy tính, tài khoản Pro hoặc Max." }
         ],
-        note: "Spearker: **" + C.brand.trainer + "**. Nội dung được cập nhật theo công bố của Anthropic tới " + C.brand.updated + "."
+        note: "Spearker: **" + C.brand.trainer + "**. Nội dung được cập nhật theo công bố của Anthropic."
       },
       {
         layout: "list", eyebrow: "Cách học", title: "Ba điều giúp bạn học hiệu quả",
