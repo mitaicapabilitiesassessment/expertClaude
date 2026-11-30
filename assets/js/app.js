@@ -66,7 +66,7 @@
       "</div></div></header>" +
       '<main id="view"></main>' +
       '<footer class="site-foot"><div class="wrap">' + logo() +
-      '<div><div class="who">Trình bày bởi <b>' + esc(B.trainer) + "</b> · " + esc(B.courseName) + '</div><div class="credit">Thông tin sản phẩm đối chiếu với tài liệu chính thức của Anthropic. Claude là thương hiệu của Anthropic; tài liệu này dùng cho đào tạo nội bộ.</div></div>' +
+      '<div><div class="who">Trình bày bởi <b>' + esc(B.trainer) + "</b> · " + esc(B.courseName) + '</div><div class="credit">Thông tin sản phẩm đối chiếu với các tài liệu được công bố chính thức bởi Anthropic. Tài liệu này chỉ dùng cho đào tạo nội bộ.</div></div>' +
       '<div class="upd">Cập nhật ' + esc(B.updated) + "<br>Dữ liệu thực hành là dữ liệu giả</div></div></footer>" +
       '<div class="toc-veil" id="tocVeil"></div><aside class="toc" id="toc" aria-label="Mục lục"></aside>' +
       '<div class="deck" id="deck" aria-hidden="true"></div>' +
