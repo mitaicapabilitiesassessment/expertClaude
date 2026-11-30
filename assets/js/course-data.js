@@ -44,7 +44,7 @@ window.Course = {
     { id: "L00", num: "00", part: 0, mins: 10, title: "Giới thiệu khoá học",
       summary: "Khoá học dành cho ai, đi theo lộ trình nào, bạn mang về được gì, và học thế nào cho hiệu quả trong 4 tiếng." },
     { id: "M1", num: "M1", part: 0.5, mins: 8, title: "Claude hôm nay: một tài khoản, nhiều nơi làm việc",
-      summary: "Bức tranh toàn cảnh: Chat, Code, Design·Slides·Docs, Claude in Chrome, điện thoại. Tất cả dùng chung một tài khoản và một hạn mức." },
+      summary: "Bức tranh toàn cảnh: Chat, Code, Design · Slides · Docs, Claude in Chrome, điện thoại. Tất cả dùng chung một tài khoản và một hạn mức." },
     { id: "M2", num: "M2", part: 0.5, mins: 10, title: "Cá nhân hoá Claude: model, mức suy nghĩ, Projects và bộ nhớ",
       summary: "Những thiết lập có ở cả Chat lẫn Code giúp Claude hiểu bạn hơn và làm đúng ý ngay từ lần đầu." },
     { id: "M3", num: "M3", part: 0.5, mins: 12, title: "Mở rộng năng lực: Skills, Connectors, Artifacts và tạo file",
@@ -100,12 +100,12 @@ window.Course = {
 
   /* ---------- 3 việc thực hành ---------- */
   viec: [
-    { n: 1, lesson: "L08", title: "Một skill làm báo cáo doanh thu",
+    { n: 1, lesson: "L08", title: "Một skill tạo nhanh báo cáo doanh thu",
       text: "Biến file Excel doanh thu phí bảo hiểm thô thành bộ slide báo cáo, rồi tháng sau chỉ cần một dòng lệnh." },
-    { n: 2, lesson: "L15", title: "Bản tin tự đến mỗi sáng",
+    { n: 2, lesson: "L15", title: "Bản tin tổng hợp tự động cập nhật mỗi sáng",
       text: "Claude hỏi bạn cần biết gì mỗi sáng, rồi tự làm bản tin lúc 8:00 mỗi ngày làm việc." },
     { n: 3, lesson: "L16", title: "Website của riêng bạn",
-      text: "Claude phỏng vấn bạn, các trợ lý dựng trang song song, rồi đưa trang lên mạng với địa chỉ riêng." }
+      text: "Claude phỏng vấn bạn, các sub-agents dựng trang song song, rồi đưa trang lên mạng với địa chỉ riêng." }
   ],
 
   /* ---------- kho lệnh dùng chung (Bảng lệnh K4 tự gom từ đây) ---------- */
