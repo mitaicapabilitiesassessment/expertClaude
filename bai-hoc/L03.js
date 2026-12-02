@@ -34,12 +34,12 @@
         captions: [
           "Học Claude là ==một vòng lặp==, không phải một khoá học xong là thôi.",
           "==Làm==: giao cho Claude một việc thật của bạn.",
-          "==Kẹt==: gặp lỗi, hoặc gặp một chữ không hiểu.",
+          "==Vướng==: gặp lỗi, hoặc gặp một chữ không hiểu.",
           "==Hỏi Claude==: dán lỗi, hỏi nghĩa, nhờ giải thích lại.",
           "==Hiểu==, rồi làm tiếp. Lần sau bạn tự xử lý được.",
           "Trong vòng đó, Claude đóng ==3 vai==: trợ lý, chuyên gia, hỗ trợ IT."
         ],
-        after: ["Lúc bị kẹt chính là lúc học nhanh nhất, miễn là bạn biết hỏi. Đừng tìm trên mạng hay bỏ dở: dán lỗi hoặc chữ bạn chưa hiểu vào Claude và hỏi thẳng."]
+        after: ["Lúc bị vướng lại chính là lúc học nhanh nhất, miễn là bạn biết hỏi. Đừng tìm kiếm đâu xa hay bỏ dở giữa chừng: chụp màn hình lỗi hoặc copy  chữ bạn chưa hiểu rồi paste vào Claude và hỏi."]
       },
       {
         layout: "list", eyebrow: "Vai 1 · Tư vấn viên", title: "Việc nào nên giao cho Claude?",
