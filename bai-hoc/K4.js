@@ -1,4 +1,4 @@
-/* Trang K4 · Bảng lệnh và lời nhắc (tự gom từ mọi bài) */
+/* Trang K4 · Bảng lệnh và prompt (tự gom từ mọi bài) */
 (function () {
   var C = window.Course;
   var L = C.layouts;
@@ -15,7 +15,7 @@
     return '<div class="box"><table class="cmdtbl"><tbody>' + rows + "</tbody></table></div>";
   };
 
-  /* Mọi lời nhắc trong khoá, gom theo bài */
+  /* Mọi prompt trong khoá, gom theo bài */
   L.allprompts = function () {
     var h = "";
     C.lessons.forEach(function (l) {
@@ -24,7 +24,7 @@
       if (!data) return;
       var items = [];
       data.blocks.forEach(function (b) {
-        if (b.layout === "prompt" && b.prompt) items.push({ label: b.label || b.title || "Lời nhắc", text: b.prompt });
+        if (b.layout === "prompt" && b.prompt) items.push({ label: b.label || b.title || "Prompt", text: b.prompt });
         if (b.layout === "prompts") (b.items || []).forEach(function (p) { if (p.tone !== "bad") items.push({ label: p.label, text: p.text }); });
         if (b.layout === "tips" && b.ask) items.push({ label: "Hỏi Claude", text: C.plain(b.ask).replace(/^"|"$/g, "") });
       });
@@ -45,8 +45,8 @@
         text: ["Bấm **Chép** để sao chép lệnh, dán vào ô nhập của thẻ Code. Số ở cuối mỗi dòng là bài có dùng lệnh đó. Lệnh có viền nét đứt là thao tác trên giao diện, không cần gõ."]
       },
       {
-        layout: "allprompts", anchor: "loi-nhac", eyebrow: "Lời nhắc", title: "Mọi lời nhắc trong khoá, theo từng bài",
-        text: ["Thay phần trong ngoặc vuông bằng thông tin của bạn. Lời nhắc nào dùng thường xuyên, hãy lưu thành skill ([[L07]])."]
+        layout: "allprompts", anchor: "loi-nhac", eyebrow: "Prompt", title: "Mọi prompt trong khoá, theo từng bài",
+        text: ["Thay phần trong ngoặc vuông bằng thông tin của bạn. Prompt nào dùng thường xuyên, hãy lưu thành skill ([[L07]])."]
       }
     ]
   });

@@ -66,7 +66,7 @@
       },
       {
         layout: "list", eyebrow: "Hoặc dùng skill có sẵn", title: "Skill phỏng vấn làm website",
-        text: ["Thư mục thực hành đã có sẵn skill `phong-van-website`: phiên bản đầy đủ của lời nhắc trên, gồm các câu hỏi theo thứ tự, cách ghi hồ sơ, và danh sách kiểm tra trước khi dựng trang."],
+        text: ["Thư mục thực hành đã có sẵn skill `phong-van-website`: phiên bản đầy đủ của prompt trên, gồm các câu hỏi theo thứ tự, cách ghi hồ sơ, và danh sách kiểm tra trước khi dựng trang."],
         items: [
           { k: "/", text: "Gõ `/phong-van-website` để bắt đầu." },
           { k: "✓", text: "Skill hỏi kỹ hơn, ghi vào `ho-so.md`, rồi đi cùng bạn suốt Việc 3: dựng trang, rà thông tin riêng tư, go live." },

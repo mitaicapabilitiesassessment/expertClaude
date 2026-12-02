@@ -98,7 +98,7 @@
 
   function promptBox(p) {
     var text = p.text || "";
-    return '<div class="prompt' + (p.tone ? " " + p.tone : "") + '"><div class="prompt-head"><span class="lbl">' + esc(p.label || "Lời nhắc") + "</span>" +
+    return '<div class="prompt' + (p.tone ? " " + p.tone : "") + '"><div class="prompt-head"><span class="lbl">' + esc(p.label || "Prompt") + "</span>" +
       (p.nocopy ? "" : copyBtn(plain(text))) + '</div><div class="prompt-body">' + fmt(text) + "</div></div>";
   }
   L.prompt = function (b) { return promptBox({ label: b.label, text: b.prompt, tone: b.tone }); };

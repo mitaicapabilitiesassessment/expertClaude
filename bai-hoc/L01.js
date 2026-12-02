@@ -72,7 +72,7 @@
       },
       {
         layout: "list", eyebrow: "Kỹ năng 3 · Thử và cải thiện nhanh", title: "Như dạy trẻ con đi xe đạp",
-        text: ["Claude hiếm khi đúng ý ngay lần đầu, và điều đó hoàn toàn bình thường. Người dùng giỏi cải thiện qua nhiều vòng nhỏ, thay vì cố viết một lời nhắc hoàn hảo."],
+        text: ["Claude hiếm khi đúng ý ngay lần đầu, và điều đó hoàn toàn bình thường. Người dùng giỏi cải thiện qua nhiều vòng nhỏ, thay vì cố viết một prompt hoàn hảo."],
         items: [
           { k: "01", text: "Không ai đặt đứa trẻ lên xe rồi bỏ đi. Bạn giữ yên xe, chỉnh từng chút, rồi ==buông dần==." },
           { k: "02", text: "Với AI cũng vậy: ==làm nhanh một bản nháp==, chỉ ra chỗ chưa ổn, rồi để Claude sửa." },

@@ -85,7 +85,7 @@
       },
       {
         layout: "tips", eyebrow: "Bài tập", title: "Thử ngay",
-        try: "Dùng lời nhắc ở chế độ Plan với hồ sơ của bạn, chọn một trong 3 phiên bản, rồi sửa bằng giọng nói tới khi ưng ý.",
+        try: "Dùng prompt ở chế độ Plan với hồ sơ của bạn, chọn một trong 3 phiên bản, rồi sửa bằng giọng nói tới khi ưng ý.",
         ask: "\"Trong công việc của team mình, việc nào nên chia cho nhiều trợ lý làm song song?\""
       }
     ]

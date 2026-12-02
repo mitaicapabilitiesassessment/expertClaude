@@ -78,12 +78,12 @@
         text: ["Đây chính là bài tập ở [[M3]], nhưng làm trong Code. Hãy để ý những việc bạn ==không phải làm==."],
         steps: [
           "Mở thẻ **Code**, chọn thư mục `hoc-claude-code`.",
-          "Dán lời nhắc bên dưới và gửi.",
+          "Dán prompt bên dưới và gửi.",
           "Claude tự đọc 3 biên bản họp và viết file `tom-tat-hop.md` ngay cạnh chúng. Bạn không đính kèm, không tải về gì cả."
         ]
       },
       {
-        layout: "prompt", eyebrow: "Lời nhắc để dán", label: "Dán vào thẻ Code",
+        layout: "prompt", eyebrow: "Prompt để dán", label: "Dán vào thẻ Code",
         prompt: "Đọc giúp mình 3 biên bản họp trong thư mục `tai-lieu` và tóm tắt thành một trang gồm: các quyết định đã chốt, việc cần làm (ai làm, hạn chót), và vấn đề còn bỏ ngỏ. Lưu thành file `tom-tat-hop.md` ngay trong thư mục đó."
       },
       {

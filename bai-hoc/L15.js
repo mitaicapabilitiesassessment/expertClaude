@@ -77,8 +77,8 @@
         layout: "steps", screen: "code", eyebrow: "Bước 3 · Hẹn giờ", title: "Cho bản tin tự chạy mỗi sáng",
         steps: [
           "Ở thanh bên của ứng dụng, mở **Scheduled** và tạo một task mới, chọn chạy trên máy (Local).",
-          "Chọn tần suất ==Weekdays== (các ngày làm việc), giờ ==8:00==, dán lời nhắc bên dưới, chọn thư mục `hoc-claude-code`.",
-          "Hoặc chỉ cần nói với Claude bằng một câu (lời nhắc thứ hai).",
+          "Chọn tần suất ==Weekdays== (các ngày làm việc), giờ ==8:00==, dán prompt bên dưới, chọn thư mục `hoc-claude-code`.",
+          "Hoặc chỉ cần nói với Claude bằng một câu (prompt thứ hai).",
           "Bấm ==Run now== để chạy thử một lần.",
           "Mỗi lần Claude xin quyền trong lúc chạy thử, chọn ==luôn cho phép== để những lần sau không bị treo."
         ],
@@ -86,9 +86,9 @@
         sources: [{ label: "Claude Code docs · Desktop scheduled tasks", url: "https://code.claude.com/docs/en/desktop-scheduled-tasks" }]
       },
       {
-        layout: "prompts", eyebrow: "Lời nhắc cho lịch chạy", title: "Hai cách hẹn giờ",
+        layout: "prompts", eyebrow: "Prompt cho lịch chạy", title: "Hai cách hẹn giờ",
         items: [
-          { label: "Dán vào ô lời nhắc của task", text: "Đọc `02-ban-tin/yeu-cau.md` và làm bản tin buổi sáng hôm nay đúng theo yêu cầu trong đó. Lưu thành trang HTML trong `02-ban-tin`, đặt tên theo ngày (ví dụ 2026-11-23.html). Không trả lời hay gửi email nào thay mình." },
+          { label: "Dán vào ô prompt của task", text: "Đọc `02-ban-tin/yeu-cau.md` và làm bản tin buổi sáng hôm nay đúng theo yêu cầu trong đó. Lưu thành trang HTML trong `02-ban-tin`, đặt tên theo ngày (ví dụ 2026-11-23.html). Không trả lời hay gửi email nào thay mình." },
           { label: "Hoặc nói với Claude", text: "Tạo giúp mình một lịch chạy trên máy này: 8:00 sáng các ngày làm việc, làm bản tin buổi sáng theo `02-ban-tin/yeu-cau.md` và lưu vào `02-ban-tin`." }
         ]
       },

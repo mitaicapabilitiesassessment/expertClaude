@@ -83,7 +83,7 @@
       {
         layout: "steps", screen: "code", eyebrow: "Thực hành", title: "Claude vẫn nhớ quy tắc ở phiên mới",
         steps: [
-          "Dán lời nhắc ở trên, trả lời các câu hỏi, nhớ nói 3 quy tắc: ==trả lời bằng tiếng Việt==, ==số tiền dạng 1.250.000đ==, ==không sửa file trong `01-ban-hang/`==.",
+          "Dán prompt ở trên, trả lời các câu hỏi, nhớ nói 3 quy tắc: ==trả lời bằng tiếng Việt==, ==số tiền dạng 1.250.000đ==, ==không sửa file trong `01-ban-hang/`==.",
           "Claude viết `CLAUDE.md`. Đọc lại và sửa nếu cần.",
           "Gõ `/clear` để bắt đầu lại trên mặt bàn trống.",
           "Hỏi: \"Tổng phí tháng 9 là bao nhiêu?\" Claude vẫn trả lời bằng tiếng Việt, số tiền đúng dạng 953.779.000đ.",

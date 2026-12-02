@@ -48,7 +48,7 @@
         prompt: "Xem lại các phiên làm việc của mình trong thư mục này suốt tuần qua và đề xuất: (1) việc nào mình làm đi làm lại, nên lưu thành skill; (2) điều gì mình phải nhắc bạn nhiều lần, nên ghi vào CLAUDE.md; (3) skill nào chạy chưa ổn và nên sửa gì. Liệt kê từng đề xuất kèm lý do, chờ mình duyệt rồi mới sửa.",
         after: [
           "Khi Claude làm sai, đa số chỉ sửa kết quả rồi đi tiếp, và lần sau Claude lại sai đúng chỗ đó. Ghi điều cần sửa vào sổ hoặc vào skill thì lỗi đó hiếm khi lặp lại.",
-          "Muốn khỏi phải nhớ? Biến lời nhắc này thành ==lịch chạy mỗi chiều thứ Sáu==, như cách làm bản tin ở [[L15]]."
+          "Muốn khỏi phải nhớ? Biến prompt này thành ==lịch chạy mỗi chiều thứ Sáu==, như cách làm bản tin ở [[L15]]."
         ]
       },
       {
@@ -93,7 +93,7 @@
         layout: "statement", eyebrow: "Lời cuối",
         lines: ["Cảm ơn bạn đã học", "đến ==bài cuối cùng==."],
         sub: "Bạn cầm lái, Claude làm.",
-        after: ["Có chỗ nào chưa rõ, hãy hỏi Claude trước, rồi hỏi " + C.brand.trainer + " sau. Toàn bộ lệnh và lời nhắc của khoá nằm ở [[K4|Bảng lệnh và lời nhắc]] để bạn tra lại bất cứ lúc nào."]
+        after: ["Có chỗ nào chưa rõ, hãy hỏi Claude trước, rồi hỏi " + C.brand.trainer + " sau. Toàn bộ lệnh và prompt của khoá nằm ở [[K4|Bảng lệnh và prompt]] để bạn tra lại bất cứ lúc nào."]
       }
     ]
   });

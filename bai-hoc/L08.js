@@ -92,7 +92,7 @@
         layout: "prompt", screen: "code", eyebrow: "Bước 3 · Nghiệm thu", title: "Đừng tin con số chưa kiểm tra",
         label: "Dán sau khi có bộ slide",
         prompt: "Trước khi mình dùng báo cáo này: lập bảng đối chiếu cho từng file gồm số dòng gốc, số dòng bị loại (đơn huỷ, đơn chờ thanh toán, đơn trùng, dòng tổng), số đơn còn lại và tổng phí. So với dòng \"Tổng cộng\" trong file gốc thì lệch bao nhiêu, vì sao? Liệt kê mã các đơn bị trùng và các đơn thiếu khu vực.",
-        after: ["Lời nhắc này bắt Claude ==chỉ ra cách nó kiểm tra==, cũng như những dòng đã bỏ hoặc sửa."]
+        after: ["Prompt này bắt Claude ==chỉ ra cách nó kiểm tra==, cũng như những dòng đã bỏ hoặc sửa."]
       },
       {
         layout: "table", eyebrow: "Kết quả nghiệm thu mẫu", title: "Claude phát hiện dòng Tổng cộng bị sai",

@@ -84,7 +84,7 @@
         after: ["Tên người dùng xem ở ảnh đại diện góc trên bên phải khi đăng nhập github.com. Website sẽ có địa chỉ `https://<tên-github>.github.io`, luôn viết chữ thường."]
       },
       {
-        layout: "prompt", screen: "code", eyebrow: "Việc 3 · Bước 6 · Go live", title: "Một lời nhắc để đưa trang lên mạng",
+        layout: "prompt", screen: "code", eyebrow: "Việc 3 · Bước 6 · Go live", title: "Một prompt để đưa trang lên mạng",
         label: "Thay <tên-github> bằng tên của bạn (chữ thường)",
         prompt: "Đưa website trong `03-website` lên mạng bằng GitHub Pages với địa chỉ https://<tên-github>.github.io. Kiểm tra máy đã có git và GitHub CLI chưa, thiếu thì xin phép cài. Mình sẽ tự đăng nhập GitHub trên trình duyệt. Tạo kho `<tên-github>.github.io` (công khai), KHÔNG đưa file `ho-so.md` và thư mục `phuong-an-khac` lên. Hỏi mình trước mỗi bước, và báo đường link khi trang đã chạy."
       },
@@ -96,7 +96,7 @@
           "Claude tạo kho, đẩy các file của trang lên (không kèm `ho-so.md`) và bật ==GitHub Pages==.",
           "Mở `https://<tên-github>.github.io` trên ==điện thoại==."
         ],
-        after: ["Lần đầu mất vài phút vì phải cài công cụ, những lần sau chỉ vài giây. Kho `<tên-github>.github.io` là ==kho công khai==: ai cũng đọc được mọi file, nên lời nhắc mới dặn không đưa `ho-so.md` (bản ghi nguyên văn câu trả lời phỏng vấn) lên."],
+        after: ["Lần đầu mất vài phút vì phải cài công cụ, những lần sau chỉ vài giây. Kho `<tên-github>.github.io` là ==kho công khai==: ai cũng đọc được mọi file, nên prompt mới dặn không đưa `ho-so.md` (bản ghi nguyên văn câu trả lời phỏng vấn) lên."],
         note: "Vừa đưa lên đã thấy lỗi 404? GitHub Pages có thể cần vài phút để trang chạy. Đợi một chút rồi nhờ Claude kiểm tra trạng thái Pages."
       },
       {

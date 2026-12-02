@@ -93,8 +93,8 @@ window.Course = {
       summary: "3 thói quen giúp bạn tự học tiếp khi Claude thay đổi, và những skill nên thử sau khoá học." },
     { id: "K3", num: "K3", part: 9, kind: "guide", title: "Tiếng Việt và giọng nói",
       summary: "Để Claude trả lời bằng tiếng Việt, gõ tiếng Việt không lỗi, và đọc chính tả miễn phí." },
-    { id: "K4", num: "K4", part: 9, kind: "guide", title: "Bảng lệnh và lời nhắc",
-      summary: "Mọi lệnh và lời nhắc trong khoá học ở một chỗ, có nút Chép." }
+    { id: "K4", num: "K4", part: 9, kind: "guide", title: "Bảng lệnh và prompt",
+      summary: "Mọi lệnh và prompt trong khoá học ở một chỗ, có nút Chép." }
   ],
 
 

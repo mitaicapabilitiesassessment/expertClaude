@@ -78,7 +78,7 @@
         ]
       },
       {
-        layout: "prompts", eyebrow: "Hai lời nhắc nên thuộc", title: "Nhờ Claude dạy, nhờ Claude gỡ lỗi",
+        layout: "prompts", eyebrow: "Hai prompt nên thuộc", title: "Nhờ Claude dạy, nhờ Claude gỡ lỗi",
         text: ["Dùng được ở mọi bài. Chỉ cần thay phần trong ngoặc vuông."],
         items: [
           { label: "Nhờ Claude dạy", text: "Giải thích [khái niệm] cho mình như cho người không biết kỹ thuật, kèm một ví dụ trong [lĩnh vực hoặc vị trí của bạn]. Sau đó hỏi mình 3 câu để kiểm tra xem mình đã hiểu chưa." },
@@ -99,7 +99,7 @@
         layout: "steps", screen: "code", anchor: "go-loi", eyebrow: "Trainer làm mẫu", title: "Gỡ một lỗi thật trong một phút",
         steps: [
           "Trong lúc làm, gặp một lỗi bất kỳ (ví dụ máy chưa cài công cụ đọc Excel).",
-          "Chụp màn hình, dán vào Claude cùng lời nhắc \"Nhờ Claude gỡ lỗi\" ở trên.",
+          "Chụp màn hình, dán vào Claude cùng prompt \"Nhờ Claude gỡ lỗi\" ở trên.",
           "Claude giải thích nguyên nhân bằng tiếng Việt và đề xuất cách sửa.",
           "Bạn đồng ý thì Claude sửa rồi làm tiếp."
         ]
@@ -110,7 +110,7 @@
       },
       {
         layout: "tips", eyebrow: "Bài tập", title: "Làm ngay hôm nay",
-        try: "Dùng lời nhắc phỏng vấn ở trên cho chính bạn, giữ lại danh sách 5 việc để tự động hoá dần trong lúc học.",
+        try: "Dùng prompt phỏng vấn ở trên cho chính bạn, giữ lại danh sách 5 việc để tự động hoá dần trong lúc học.",
         ask: "\"Giải thích 'context window' cho mình bằng ví dụ trong nghề bảo hiểm, rồi hỏi mình 3 câu.\""
       }
     ]

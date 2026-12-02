@@ -73,12 +73,12 @@
         layout: "steps", screen: "chat", eyebrow: "Thực hành khởi động", title: "Từ biên bản họp ra tài liệu Word",
         steps: [
                     "Mở cuộc trò chuyện mới (hoặc trong project \"Team kinh doanh\" ở bài trước), đính kèm 3 biên bản họp trong `tai-lieu/`.",
-          "Dán lời nhắc bên dưới.",
+          "Dán prompt bên dưới.",
           "Mở artifact Claude tạo ra, sửa một câu cho đúng giọng của team, rồi xuất ra **Word**."
         ]
       },
       {
-        layout: "prompt", eyebrow: "Lời nhắc để dán", label: "Dán vào Chat",
+        layout: "prompt", eyebrow: "Prompt để dán", label: "Dán vào Chat",
         prompt: "Đọc 3 biên bản họp mình gửi và làm một tài liệu tổng hợp 1 trang cho team, gồm 3 mục:\n1. Các quyết định đã chốt (kèm ngày họp).\n2. Việc cần làm: ai làm, hạn chót, trạng thái.\n3. Vấn đề còn bỏ ngỏ cần bàn tiếp.\nĐưa kết quả thành tài liệu (Docs) để mình xuất ra Word. Không thêm thông tin không có trong biên bản.",
         after: ["[[L02]] sẽ làm lại đúng việc này trong **Claude Code**: không phải đính kèm file, không phải tải kết quả về. Hãy để ý sự khác biệt."]
       },
