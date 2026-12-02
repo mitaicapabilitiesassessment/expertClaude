@@ -74,7 +74,7 @@
           "Claude giải thích: Python là ngôn ngữ để chạy các script nhỏ, cài như một ứng dụng bình thường.",
           "Hiểu rồi thì ==cho phép==, Claude cài và làm tiếp."
         ],
-        after: ["Gần như chắc chắn bạn sẽ gặp tình huống này. Đây chính là vòng \"làm, kẹt, hỏi, hiểu\" ở [[L03]]."],
+        after: ["Gần như chắc chắn bạn sẽ gặp tình huống này. Đây chính là vòng \"làm, vướng, hỏi, hiểu\" ở [[L03]]."],
         note: "Máy công ty không cho cài phần mềm? Mở file bằng Excel, **Lưu thành CSV**, rồi nhờ Claude làm từ file CSV. Hoặc làm Việc 1 trong thẻ **Chat** (chạy trên máy chủ của Anthropic) bằng cách đính kèm 3 file."
       },
       {
