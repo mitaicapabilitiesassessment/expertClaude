@@ -66,8 +66,8 @@
       },
       {
         layout: "statement", eyebrow: "Một câu để nhớ",
-        lines: ["Bạn ==cầm lái==,", "Claude làm."],
-        sub: "Bắt đầu từ việc nhỏ, rồi thêm dần.",
+        lines: ["Bạn ==điều khiển==,", "Claude vận hành."],
+        sub: "Bắt đầu từ những việc nhỏ, rồi thêm dần, tăng dần độ khó.",
         after: ["Không cần dựng cả hệ thống ngay. Bắt đầu với ==một việc==, làm cho nó chạy ổn định, rồi mới thêm việc tiếp theo."]
       },
       {
