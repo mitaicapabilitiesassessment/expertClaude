@@ -44,7 +44,7 @@
           { k: "01", text: "Mỗi trợ lý là một Claude phụ, làm trên ==mặt bàn sạch của riêng nó==, với chỉ dẫn và quyền riêng." },
           { k: "02", text: "Trợ lý đọc nhiều nhưng ==chỉ mang về bản tóm tắt==, nên mặt bàn chính không bị đầy." },
           { k: "03", text: "Việc đủ lớn thì Claude ==tự gọi trợ lý==; bạn cũng có thể ==yêu cầu thẳng== trong lời giao việc." },
-          { k: "!", text: "Trợ lý dùng ==chung hạn mức== với bạn: càng nhiều trợ lý cùng làm, hạn mức càng hao nhanh." }
+          { k: "!", text: "Trợ lý dùng ==chung hạn mức== với gói: càng nhiều trợ lý cùng làm, hạn mức càng hao nhanh." }
         ]
       },
       {
