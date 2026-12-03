@@ -52,7 +52,7 @@
         layout: "list", eyebrow: "Tin vui", title: "Bạn không cần gõ lệnh git",
         items: [
           { k: "01", text: "Claude gõ mọi lệnh và ==hỏi bạn trước mỗi bước==." },
-          { k: "02", text: "Bạn chỉ cần ==một tài khoản GitHub== và ==tự đăng nhập==. Claude không bao giờ cần mật khẩu của bạn." },
+          { k: "02", text: "Bạn chỉ cần ==một tài khoản GitHub== và ==tự đăng nhập==. Claude không bao giờ yêu cầu mật khẩu của bạn." },
           { k: "03", text: "Muốn quay lại thì nói: ==\"quay lại bản trước khi đổi màu\"==." }
         ]
       },
@@ -103,7 +103,7 @@
         layout: "prompt", screen: "code", eyebrow: "Việc 3 · Bước 7 · Thử một thay đổi", title: "Sửa, lưu mốc, tự cập nhật",
         label: "Dán vào thẻ Code",
         prompt: "Đổi màu chủ đạo của website sang xanh lá đậm, lưu một mốc với ghi chú ngắn bằng tiếng Việt, rồi đẩy lên GitHub. Báo mình khi trang trên mạng đã cập nhật.",
-        after: ["Muốn quay lại? Nói: \"Quay lại bản trước khi đổi màu, rồi đẩy lên.\" Đây chính là cỗ máy thời gian."]
+        after: ["Muốn quay lại? Nói: \"Quay lại bản trước khi đổi màu, rồi đẩy lên.\" Đây chính là lí do gọi Github là cỗ máy thời gian."]
       },
       {
         layout: "list", eyebrow: "Vì sao dùng Code", title: "Vì sao việc này cần Claude Code",
