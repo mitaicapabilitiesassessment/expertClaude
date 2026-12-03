@@ -10,9 +10,9 @@
     }).join(""));
     s += V.g(2, '<circle cx="100" cy="150" r="22" fill="url(#gz)"/>' + V.icon("clock", 88, 138, 24, "dk") + V.icon("cal", 70, 70, 24, "acc") + V.icon("mail", 100, 70, 24, "acc") + V.icon("globe", 130, 70, 24, "acc") + '<path d="M100 98 L100 126" class="v-line" marker-end="url(#ah)"/>', "pop");
     s += V.g(3, '<circle cx="230" cy="150" r="22" fill="url(#gz)"/>' + V.box(196, 52, 70, 70, { cls: "v-box" }) + V.icon("doc", 216, 70, 30, "acc") + V.t(231, 116, "bản tin", "xs"), "pop");
-    s += V.g(4, '<circle cx="360" cy="150" r="22" fill="#1e3350"/>' + V.t(360, 156, "zZ", "sm mut") + V.t(360, 112, "máy ngủ: bỏ lỡ", "xs mut"), "pop");
+    s += V.g(4, '<circle cx="360" cy="150" r="22" fill="#1e3350"/>' + V.t(360, 156, "zZ", "sm mut") + V.t(360, 112, "Máy tắt: bỏ lỡ", "xs mut"), "pop");
     s += V.g(5, '<path d="M372 150 C 390 120, 420 120, 436 140" class="v-acc-s" marker-end="url(#aha)"/>' + '<circle cx="448" cy="150" r="14" fill="url(#gz)"/>' + V.t(448, 112, "chạy bù 1 lần", "xs acc"), "pop");
-    s += V.g(6, V.box(160, 236, 400, 44, { cls: "v-box2", r: 22 }) + V.icon("laptop", 176, 246, 24, "acc") + V.t(380, 263, "Lịch Local: ứng dụng mở và máy thức", "sm"));
+    s += V.g(6, V.box(160, 236, 400, 44, { cls: "v-box2", r: 22 }) + V.icon("laptop", 176, 246, 24, "acc") + V.t(380, 263, "Lịch Local: Ứng dụng và máy tính đều phải mở", "sm"));
     return V.svg(720, 290, s);
   });
 
@@ -22,7 +22,7 @@
       {
         layout: "statement", eyebrow: "Bài 15 · Việc 2",
         lines: ["Đúng những gì bạn cần,", "==tự đến lúc 8:00==", "mỗi sáng ngày làm việc."],
-        sub: "Claude phỏng vấn bạn, connector đọc lịch và email, và một lịch chạy.",
+        sub: "Claude phỏng vấn bạn, connector đọc lịch và email, và một lịch chạy tự động.",
         after: [
           "Việc 2 ghép ba thứ: Claude ==phỏng vấn bạn== để biết bạn cần đọc gì mỗi sáng, ==connector== để đọc lịch và email ([[L14]]), và ==một lịch chạy== để bản tin tự đến mà bạn không cần bấm gì.",
           "Mỗi teamlead quan tâm một thứ khác nhau, nên thay vì dùng mẫu có sẵn, hãy để Claude hỏi bạn trước. Bên dưới là kết quả mẫu của một trưởng phòng kinh doanh bảo hiểm."
@@ -35,7 +35,7 @@
           "Lịch chạy lúc ==8:00==, từ thứ Hai tới thứ Sáu.",
           "8:00: Claude mở một phiên, đọc ==những nguồn bạn đã chọn==: lịch, email, tin ngành, số liệu.",
           "Claude viết trang bản tin vào thư mục `02-ban-tin`, rồi ==báo cho bạn==.",
-          "Một đêm máy ==ngủ==, lần chạy lúc 8:00 bị ==bỏ lỡ==.",
+          "Nếu máy tính ==sleep==, lần chạy lúc 8:00 bị ==bỏ lỡ==.",
           "Máy thức dậy thì ==chạy bù một lần==.",
           "Với lịch chạy ==Local==, ứng dụng phải ==mở== và máy phải ==thức==."
         ]
@@ -44,7 +44,7 @@
         layout: "steps", screen: "code", anchor: "cac-buoc", eyebrow: "Bước 1", title: "Kết nối lịch và email",
         steps: [
           "Nút **+** > **Connectors**: kết nối ==Google Calendar== và ==Gmail==.",
-          "Đăng nhập tài khoản Google và bấm cho phép.",
+          "Đăng nhập tài khoản Google và bấm cho phép truy cập các quyền.",
           "Thử hỏi: ==\"Hôm nay mình có mấy email chưa đọc?\"=="
         ]
       },
@@ -82,7 +82,7 @@
           "Bấm ==Run now== để chạy thử một lần.",
           "Mỗi lần Claude xin quyền trong lúc chạy thử, chọn ==luôn cho phép== để những lần sau không bị treo."
         ],
-        note: "Lịch chạy trên máy cần ứng dụng Claude Desktop bản 1.1.5368 trở lên. Bật **Keep computer awake** nếu muốn máy không tự ngủ trong giờ hẹn. Nhãn trong ứng dụng có thể thay đổi theo bản cập nhật.",
+        note: "Lịch chạy trên máy cần ứng dụng Claude Desktop bản 1.1.5368 trở lên. Bật **Keep computer awake** nếu muốn máy không tự sleep trong giờ hẹn. Giao diện trong ứng dụng có thể thay đổi theo bản cập nhật.",
         sources: [{ label: "Claude Code docs · Desktop scheduled tasks", url: "https://code.claude.com/docs/en/desktop-scheduled-tasks" }]
       },
       {
@@ -96,9 +96,9 @@
         layout: "compare", eyebrow: "Lưu ý", title: "Local hay Cloud?",
         cols: [
           { who: "Chạy trên máy (Local)", title: "Đủ cho bản tin", items: ["Chỉ chạy khi ==ứng dụng mở và máy thức==", "Sáng nào máy ngủ: khi thức dậy ==chạy bù một lần==", "Đọc và ghi được file trên máy bạn"] },
-          { who: "Chạy trên đám mây (Cloud)", title: "Khi máy tắt vẫn chạy", items: ["Chạy cả khi máy tắt", "==Không thấy file trên máy== bạn, kết quả phải lưu chỗ khác", "Quản lý bằng lệnh `/schedule` (trước đây gọi là routines)"] }
+          { who: "Chạy trên Cloud", title: "Khi máy tắt vẫn chạy", items: ["Chạy cả khi máy tắt", "==Claude không thấy file trên máy== bạn, kết quả phải lưu chỗ khác", "Quản lý bằng lệnh `/schedule` (trước đây gọi là routines)"] }
         ],
-        thumb: "Giờ chạy thực tế có thể trễ vài phút so với giờ hẹn. 8:00 mà bản tin chưa tới thì cũng đừng lo."
+        thumb: "Giờ chạy thực tế có thể trễ vài phút so với giờ hẹn. 8:00 mà bản tin chưa tới thì cũng đừng quá bất ngờ."
       },
       {
         layout: "list", eyebrow: "Vì sao dùng Code", title: "Vì sao làm việc này trong Claude Code",
