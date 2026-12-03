@@ -51,8 +51,8 @@
         widths: ["32%", "20%", "48%"],
         keyCol: 1,
         rows: [
-          ["Năng lực cao nhất hiện có", "Fable 5.2", "Phiên agent chạy hàng giờ, nghiên cứu sâu nhiều bước, phân tích rồi làm thành tài liệu, bảng tính hay bộ slide hoàn chỉnh"],
-          ["Việc phức tạp, dài hơi, công việc doanh nghiệp", "Opus 5.5", "Agent tự làm nhiều giờ liền, sửa trên diện rộng, hệ thống phức tạp, việc nhiều hình ảnh, điều khiển máy tính"],
+          ["Năng lực cao nhất hiện có", "Fable 5.2", "Thiết kế hệ thống, phân tích và làm các bài toán cực khó mà mô hình Opus với effort cao chưa giải được"],
+          ["Việc phức tạp, dài hơi, công việc doanh nghiệp", "Opus 5.5", "Xử lý các tác vụ khó, sửa trên diện rộng, hệ thống phức tạp, việc nhiều hình ảnh, điều khiển agents"],
           ["Vừa nhanh vừa giỏi cho việc hằng ngày", "Sonnet 5.5", "Viết, phân tích dữ liệu, tạo nội dung, hiểu hình ảnh, dùng công cụ"],
           ["Nhanh nhất, tiết kiệm nhất", "Haiku 5.5", "Phản hồi tức thì, khối lượng lớn, việc nhỏ cần tiết kiệm, việc giao cho trợ lý (sub-agent)"]
         ],
