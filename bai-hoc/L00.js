@@ -42,7 +42,7 @@
       {
         layout: "cards", eyebrow: "Khoá học này", title: "Dành cho ai, học thế nào",
         cards: [
-          { tag: "Học viên", title: "Teamlead và quản lý", text: "Đã dùng Claude ở mức cơ bản, muốn đưa Claude vào công việc hằng ngày của team một cách bài bản." },
+          { tag: "Học viên", title: "Teamlead và quản lý", text: "Đã dùng các công cụ AI nói chung và Claude nói riêng ở mức cơ bản, và muốn đưa Claude vào công việc hằng ngày của team một cách bài bản." },
           { tag: "Hình thức", title: "Học trực tiếp, 4 giờ", text: "Trainer chia sẻ lý thuyết và làm mẫu, học viên thực hành ngay trên máy của mình với thư mục thực hành được chuẩn bị sẵn." },
           { tag: "Công cụ", title: "Ứng dụng Claude", text: "Thẻ Chat và thẻ Code trong ứng dụng Claude trên máy tính, tài khoản Pro hoặc Max." }
         ],
