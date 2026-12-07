@@ -23,7 +23,7 @@
         rows: [
           ["Free", "0", "Chat trên web, máy tính, điện thoại; tạo file, artifact, connector. ==Không có Claude Code==, không có Opus, tối đa 5 project."],
           ["Pro", "20$/tháng, hoặc 200$/năm (khoảng 17$/tháng)", "Có ==Claude Code==, Projects, Research, Claude in Chrome và Microsoft 365, thêm nhiều model. Fable trả bằng usage credits."],
-          ["Max", "100$/tháng", "Gấp 5 lần hạn mức Pro mỗi 5 giờ và mỗi tuần; Fable tới một nửa hạn mức tuần; 100$/tháng tín dụng API; ưu tiên giờ cao điểm."],
+          ["Max", "100$/tháng", "Gấp 5 lần hạn mức Pro mỗi 5 giờ và mỗi tuần; 100$/tháng tín dụng API; ưu tiên giờ cao điểm."],
           ["Ultra", "200$/tháng", "Gấp 10 lần hạn mức tuần của Pro, không giới hạn theo phiên 5 giờ (tài khoản đã xác minh); 200$/tháng tín dụng API."],
           ["Team · Enterprise", "Theo số lượng slot, dành cho doanh nghiệp", "Quản trị tập trung, SSO; dữ liệu không dùng để huấn luyện theo mặc định. Không thuộc phạm vi khoá này."]
         ],
